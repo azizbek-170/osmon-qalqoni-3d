@@ -12,6 +12,9 @@ import { kadrgaChiz, ekranga } from './uslub.js';
 import { kirlar, sensor, amallar, kirishniYangila, tugmalarniQoyVor } from './boshqaruv.js';
 import { hudChiz, hudTozala, hudKino } from './hud.js';
 import { OVOZ, ovozniYoq, ovozAlmashtir, motorOvozi, musiqaYukla, musiqaKuchi } from './ovoz.js';
+import { TIL } from './til.js';
+
+const VIDEO_TIL = TIL === 'uz' ? '' : '_' + TIL;      // videodagi yozuv ham tanlangan tilda
 
 const $ = id => document.getElementById(id), { sahna, kamera, render, yer, balandlik } = D;
 const KIRISH = 3.8;                                  // kirish kadrlari uzunligi, soniya
@@ -78,7 +81,7 @@ function oynaOch(sarlavha, matn, tugma, bosilganda, { menyu = false, video = 0, 
   $('oyinchilar').hidden = sensor;                   // telefonda ikki kishiga joy yetmaydi
   const v = $('reja');
   v.hidden = !video;
-  if (video) { v.src = `video/bosqich${video}.webm`; v.play().catch(() => { /* video ochilmasa, matn yetadi */ }); } else v.pause();
+  if (video) { v.src = `video/bosqich${video}${VIDEO_TIL}.webm`; v.play().catch(() => { /* video ochilmasa, matn yetadi */ }); } else v.pause();
   $('grafik').hidden = !grafik;
   if (grafik) grafikChiz();
   $('boshla').hidden = $('oyna').hidden = false;
