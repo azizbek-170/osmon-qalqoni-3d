@@ -28,21 +28,31 @@ Biringiz yiqilsa, sherigi omon bo'lsa, 8 soniyada qaytadi.
 | O'ng tugma / F | raketa |
 | E | tuzoq (dushman raketasini aldaydi) |
 | Shift / Q | forsaj / tormoz |
-| V / P / M | kabina / pauza / ovoz |
+| V / N / P / M | kabina / uslub / pauza / ovoz |
+
+## Ko'rinish
+
+- **Uslub:** menyuda yoki o'yinda **N** bilan almashadi: tabiiy, kino, anime, eski kino, termo, chizma, piksel.
+- **Sifat:** AVTO kompyuteringizga qarab o'zi tanlaydi. Kuchsiz video kartada PAST va TABIIY eng tez ishlaydi.
 
 ## Fayllar
 
 | Fayl | Ichida nima bor |
 |---|---|
 | `main.py` | o'yinni brauzerda ochadi |
-| `web/js/sozlama.js` | tezlik, qiyinlik, bosqichlar — **o'zgartirishni shu yerdan boshlang** |
+| `web/js/sozlama.js` | tezlik, qiyinlik, bosqichlar, musiqa balandligi — **o'zgartirishni shu yerdan boshlang** |
 | `web/js/holat.js` | o'yinning umumiy holati (ochko, jon, dushmanlar ro'yxati) |
-| `web/js/dunyo.js` | yer, suv, daraxtlar, osmon |
-| `web/js/modellar.js` | samolyot, tank, kema, baza |
+| `web/js/dunyo.js` | osmon, bulut, yer, suv, daraxtlar, sifat |
+| `web/js/modellar.js` | `.glb` modellarni o'qiydi |
 | `web/js/jang.js` | o'q, raketa, dushmanlar aqli, portlash |
+| `web/js/fizika.js` | bo'laklar, bombalar va sharli qutilar (Rapier) |
+| `web/js/effekt.js` | olov, tutun, uchqun, suv sachrashi |
+| `web/js/kamera.js` | parvoz kamerasi va musiqa zarbida almashadigan kino kadrlari |
+| `web/js/uslub.js` | film uslublari |
 | `web/js/boshqaruv.js` | sichqoncha, klaviatura, telefon |
 | `web/js/hud.js` | ekrandagi yozuvlar va radar |
-| `web/js/ovoz.js` | ovozlar |
-| `web/js/oyin.js` | menyu, bosqichlar, kamera, asosiy sikl |
+| `web/js/ovoz.js` | ovozlar va musiqa |
+| `web/js/oyin.js` | menyu, bosqichlar, samolyot, asosiy sikl |
+| `asboblar/` | modellar (Blender), musiqa (Python, librosa), effektlar (pixelfx) va reja videolari (Manim) shu kodlar bilan yasalgan. O'ynash uchun kerak emas |
 
-3D kutubxona: [Three.js](https://threejs.org) (MIT litsenziyasi), `web/kutubxona` ichida.
+Kutubxonalar: [Three.js](https://threejs.org) (MIT), [Rapier](https://rapier.rs) (Apache 2.0), effekt rasmlari pixelfx (MIT). Litsenziyalar `web/kutubxona` va `web/effektlar` ichida.

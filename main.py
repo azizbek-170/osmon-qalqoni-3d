@@ -14,8 +14,9 @@ PORTLAR = range(8000, 8020)          # birinchi bo'sh port tanlanadi
 
 
 class Fayllar(SimpleHTTPRequestHandler):
-    # Windows ba'zan .js faylni noto'g'ri turda beradi, shuning uchun o'zimiz aytamiz
-    extensions_map = {**SimpleHTTPRequestHandler.extensions_map, ".js": "text/javascript"}
+    # Windows ba'zan fayl turini noto'g'ri beradi, shuning uchun o'zimiz aytamiz
+    extensions_map = {**SimpleHTTPRequestHandler.extensions_map, ".js": "text/javascript", ".json": "application/json",
+                      ".glb": "model/gltf-binary", ".webm": "video/webm", ".ogg": "audio/ogg"}
 
     def end_headers(self):
         self.send_header("Cache-Control", "no-cache")   # kodni o'zgartirsangiz, darrov ko'rinadi

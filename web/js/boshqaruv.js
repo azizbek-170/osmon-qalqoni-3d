@@ -14,7 +14,7 @@ function amal(kim, nom, bosildi) {
   else kirlar[kim][nom] = bosildi;
 }
 
-const UMUMIY = { KeyV: 'kabina', KeyM: 'ovoz', KeyP: 'pauza', Escape: 'pauza' };
+const UMUMIY = { KeyV: 'kabina', KeyN: 'uslub', KeyM: 'ovoz', KeyP: 'pauza', Escape: 'pauza' };
 const BIRINCHI = { Space: 'otish', KeyF: 'raketa', KeyE: 'tuzoq', ShiftLeft: 'forsaj', KeyQ: 'tormoz' };
 const IKKINCHI = { KeyK: 'otish', KeyL: 'raketa', KeyI: 'tuzoq', KeyJ: 'forsaj', KeyU: 'tormoz' };
 const WASD = { KeyA: [-1, 0], KeyD: [1, 0], KeyW: [0, -1], KeyS: [0, 1] };

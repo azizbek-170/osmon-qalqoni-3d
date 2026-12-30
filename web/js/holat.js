@@ -3,6 +3,15 @@
 import * as THREE from 'three';
 import { QIYINLIK } from './sozlama.js';
 
+// Internet yoki xotira bir lahza yetmay qolsa, yana urinib ko'radi
+export async function qayta(ish, marta = 5) {
+  for (let i = 1; ; i++) {
+    try { return await ish(); } catch (xato) {
+      if (i >= marta) throw xato;
+      await new Promise(f => setTimeout(f, 250 * i));
+    }
+  }
+}
 export const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z);
 export const rnd = (a, b) => a + Math.random() * (b - a);
 export const chek = (v, a = -1, b = 1) => Math.max(a, Math.min(b, v));
@@ -12,11 +21,12 @@ export const qarash = (dan, ga) =>                                 // "dan" nuqt
   new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().lookAt(dan, ga, TEPA));
 
 export const H = {
-  holat: 'menyu',                    // menyu | parvoz | pauza
+  holat: 'menyu',                    // menyu | kirish | parvoz | pauza | tugash
   bosqich: 0, qiyinlik: 'orta',
   ochko: 0, bosqichOchkosi: 0, rekord: 0,
-  kabina: false, baza: null,
-  nishonlar: [], oqlar: [], uchqunlar: [], qutilar: [],
+  kabina: false, baza: null, uslub: 0,
+  tarix: [],                         // natija grafigi uchun: balandlik va jon
+  nishonlar: [], oqlar: [], qutilar: [],
   oyinchilar: [],                    // bitta yoki ikkita uchuvchi
   tugat: () => {},                   // oyin.js ichida beriladi
 };

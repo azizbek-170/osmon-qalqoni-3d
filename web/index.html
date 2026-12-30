@@ -6,7 +6,7 @@
 <title>Osmon Qalqoni</title>
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="style.css">
-<script type="importmap">{ "imports": { "three": "./kutubxona/three.module.js" } }</script>
+<script type="importmap">{ "imports": { "three": "./kutubxona/three.module.js", "rapier": "./kutubxona/rapier.js" } }</script>
 </head>
 <body>
 <canvas id="sahna"></canvas>
@@ -18,15 +18,22 @@
   <button data-t="forsaj">FORSAJ</button><button data-t="otish">O'Q</button>
 </div>
 
-<div id="oyna">
-  <h1 id="sarlavha">OSMON QALQONI</h1>
-  <p id="matn">Yuklanmoqda…</p>
-  <div id="oyinchilar" class="tanlov" hidden><button data-n="1">BIR KISHI</button><button data-n="2">IKKI KISHI</button></div>
-  <div id="qiyinlik" class="tanlov" hidden>
-    <button data-q="oson">OSON</button><button data-q="orta">O'RTA</button><button data-q="qiyin">QIYIN</button>
+<main id="oyna">
+  <div id="panel">
+    <h1 id="sarlavha">OSMON QALQONI</h1>
+    <video id="reja" muted playsinline hidden></video>
+    <canvas id="grafik" width="560" height="190" hidden></canvas>
+    <p id="matn">Yuklanmoqda…</p>
+    <div id="tanlovlar" hidden>
+      <div id="oyinchilar" class="tanlov"></div>
+      <div class="qator"><span>Qiyinlik</span><div id="qiyinlik" class="tanlov"></div></div>
+      <div class="qator"><span>Uslub</span><div id="uslub" class="tanlov"></div></div>
+      <div class="qator"><span>Sifat</span><div id="sifat" class="tanlov"></div></div>
+    </div>
+    <button id="boshla" hidden>BOSHLASH</button>
   </div>
-  <button id="boshla" hidden>BOSHLASH</button>
-</div>
+</main>
+<div id="yuklash"></div>
 
 <script type="module" src="js/oyin.js"></script>
 <noscript>O'yin uchun JavaScript yoqilgan bo'lishi kerak.</noscript>
