@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>Osmon Qalqoni</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{ "imports": { "three": "./kutubxona/three.module.js" } }</script>
+</head>
+<body>
+<canvas id="sahna"></canvas>
+<canvas id="hud"></canvas>
+
+<div id="tugmalar">
+  <button data-t="pauza">PAUZA</button><button data-t="kabina">KABINA</button>
+  <button data-t="tuzoq">TUZOQ</button><button data-t="raketa">RAKETA</button>
+  <button data-t="forsaj">FORSAJ</button><button data-t="otish">O'Q</button>
+</div>
+
+<div id="oyna">
+  <h1 id="sarlavha">OSMON QALQONI</h1>
+  <p id="matn">Yuklanmoqda…</p>
+  <div id="oyinchilar" class="tanlov" hidden><button data-n="1">BIR KISHI</button><button data-n="2">IKKI KISHI</button></div>
+  <div id="qiyinlik" class="tanlov" hidden>
+    <button data-q="oson">OSON</button><button data-q="orta">O'RTA</button><button data-q="qiyin">QIYIN</button>
+  </div>
+  <button id="boshla" hidden>BOSHLASH</button>
+</div>
+
+<script type="module" src="js/oyin.js"></script>
+<noscript>O'yin uchun JavaScript yoqilgan bo'lishi kerak.</noscript>
+</body>
+</html>

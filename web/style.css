@@ -1,0 +1,21 @@
+* { box-sizing: border-box; user-select: none; -webkit-user-select: none; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #10202b; touch-action: none;
+             font: bold 15px "Courier New", monospace; color: #e6f4ea; }
+canvas { position: fixed; inset: 0; width: 100%; height: 100%; }
+#sahna { image-rendering: pixelated; }      /* kichik rasm kattalashadi = piksel uslub */
+
+#oyna { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center;
+        justify-content: center; gap: 16px; text-align: center; padding: 16px; background: #0b1a24c0; overflow: auto; }
+#oyna h1 { margin: 0; font-size: clamp(26px, 6vw, 42px); color: #7fe0c0; }
+#oyna p { margin: 0; max-width: 620px; line-height: 1.55; white-space: pre-line; }
+
+button { font: inherit; color: #10202b; background: #7fe0c0; border: 3px solid #10202b; padding: 12px 24px; cursor: pointer; }
+button:hover, button:focus-visible { background: #b5f3dd; outline: none; }
+.tanlov { display: flex; gap: 8px; }
+.tanlov button { background: #35505e; color: #e6f4ea; padding: 8px 14px; }
+.tanlov button.tanlangan { background: #ffcf5c; color: #10202b; }
+
+#tugmalar { position: fixed; right: 12px; bottom: 12px; display: none; grid-template-columns: 1fr 1fr; gap: 8px; }
+#tugmalar button { width: 84px; height: 60px; padding: 0; font-size: 12px; opacity: .75; touch-action: none; }
+.sensor #tugmalar { display: grid; }        /* faqat telefonda ko'rinadi */
+[hidden] { display: none !important; }

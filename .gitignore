@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.idea/
+.venv/
+.claude/
+
+# tugallanmagan yangi versiya, hozirgi o'yin ishlatmaydi
+yangilash/
+asboblar/
+web/modellar/
+web/effektlar/
+web/musiqa/
+web/video/
+web/kutubxona/rapier*
